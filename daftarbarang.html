@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daftar Barang</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-dark">
+      <div class="container-fluid">
+          <a class="navbar-brand" href="https://www.instagram.com/perpusmalang/?hl=id"><span class="span1">Inventaris</span> <span class="span">Barang</span></a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+              <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse " id="navbarNavAltMarkup">
+              <div class="navbar-nav ms-auto ">
+                  <a class="nav-link text-white" href="index.html#welcome">Home</a>
+                  <a class="nav-link text-white" href="peminjaman.html">Data Barang</a>
+                  <a class="nav-link text-white" href="#">Daftar Barang</a>
+                  <a class="nav-link text-white" href="formulir4.html">Formulir Data </a>
+                  <a class="nav-link text-white" href="kritikdansaran.html">Kritik dan Kontak </a>
+              </div>
+          </div>
+      </div>
+    </nav>
+
+    <section id="daftar-barang">
+      <h2 class="text-center pt-3 text-white">Daftar Barang Inventaris</h2>
+       <div class="container pb-5 ">
+          <div class="row">
+             <div class="col-12 col-sm-6 col-md-4 " style="margin-top: 25px" id="kabelrol">
+                <div class="card">
+                    <img src="asset/img/kabel_rol-removebg-preview.png" class="card-img-top" alt="Kabel Rol">
+                    <div class="card-body">
+                        <h5 class="card-title text-white">Kabel Rol</h5>
+                        <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modalKabelRol">
+                            Pinjam Barang
+                        </button>
+
+                        <div class="modal fade" id="modalKabelRol" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="modalKabelRolLabel" aria-hidden="true">
+                            <div class="modal-dialog">
+                                <div class="modal-content">
+                                    <div class="modal-header">
+                                        <h5 class="modal-title" id="modalKabelRolLabel">Kesepakatan Peminjaman</h5>
+                                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                    </div>
+                                    <div class="modal-body">
+                                        Barang ini merupakan kepemilikan jurusan dan bisa digunakan untuk bersama. Maka jagalah barang tersebut agar bisa digunakan lebih lama.
+                                        <br> Apakah Anda akan meminjam Kabel Rol tersebut?
+                                    </div>
+                                    <div class="modal-footer">
+                                        <button type="button" class="btn btn-success" data-bs-dismiss="modal">Tutup</button>
+                                        <a href="formulir4.html"><button type="submit" class="btn btn-primary">Pinjam</button></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-md-4" style="margin-top: 25px" id="proyektor">
+                <div class="card">
+                    <img src="asset/img/MS550_GT-Rev-removebg-preview.png" class="card-img-top" alt="Proyektor">
+                    <div class="card-body">
+                        <h5 class="card-title text-white">Proyektor</h5>
+                        <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modalProyektor">
+                            Pinjam Barang
+                        </button>
+                        
+                        <div class="modal fade" id="modalProyektor" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="modalProyektorLabel" aria-hidden="true">
+                            <div class="modal-dialog">
+                                <div class="modal-content">
+                                    <div class="modal-header">
+                                        <h5 class="modal-title" id="modalProyektorLabel">Kesepakatan Peminjaman</h5>
+                                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                    </div>
+                                    <div class="modal-body">
+                                        Barang ini merupakan kepemilikan jurusan dan bisa digunakan untuk bersama. Maka jagalah barang tersebut agar bisa digunakan lebih lama.
+                                        <br> Apakah Anda akan meminjam Proyektor tersebut?
+                                    </div>
+                                    <div class="modal-footer">
+                                        <button type="button" class="btn btn-success" data-bs-dismiss="modal">Tutup</button>
+                                        <a href="formulir4.html"><button type="submit" class="btn btn-primary">Pinjam</button></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-md-4" style="margin-top: 25px" id="laptop">
+              <div class="card">
+                  <img src="asset/img/w800.png" class="card-img-top" alt="Laptop">
+                  <div class="card-body">
+                      <h5 class="card-title text-white">Laptop</h5>
+                      <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modalLaptop">
+                          Pinjam Barang
+                      </button>
+
+                      
+                      <div class="modal fade" id="modalLaptop" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="modalLaptopLabel" aria-hidden="true">
+                          <div class="modal-dialog">
+                              <div class="modal-content">
+                                  <div class="modal-header">
+                                      <h5 class="modal-title" id="modalLaptopLabel">Kesepakatan Peminjaman</h5>
+                                      <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                  </div>
+                                  <div class="modal-body">
+                                      Barang ini merupakan kepemilikan jurusan dan bisa digunakan untuk bersama. Maka jagalah barang tersebut agar bisa digunakan lebih lama.
+                                      <br> Apakah Anda akan meminjam Laptop tersebut?
+                                  </div>
+                                  <div class="modal-footer">
+                                      <button type="button" class="btn btn-success" data-bs-dismiss="modal">Tutup</button>
+                                      <a href="formulir4.html"><button type="submit" class="btn btn-primary">Pinjam</button></a>
+                                  </div>
+                              </div>
+                          </div>
+                      </div>
+                  </div>
+              </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-md-4" style="margin-top: 25px" id="kabelvga">
+            <div class="card">
+                <img src="asset/img/vga-removebg-preview.png" class="card-img-top" alt="Laptop">
+                <div class="card-body">
+                    <h5 class="card-title text-white">Kabel VGA</h5>
+                    <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modalKabelVga">
+                        Pinjam Barang
+                    </button>
+
+                    
+                    <div class="modal fade" id="modalKabelVga" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="modalKabelVgaLabel" aria-hidden="true">
+                        <div class="modal-dialog">
+                            <div class="modal-content">
+                                <div class="modal-header">
+                                    <h5 class="modal-title" id="modalKabelVgaLabel">Kesepakatan Peminjaman</h5>
+                                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                </div>
+                                <div class="modal-body">
+                                    Barang ini merupakan kepemilikan jurusan dan bisa digunakan untuk bersama. Maka jagalah barang tersebut agar bisa digunakan lebih lama.
+                                    <br> Apakah Anda akan meminjam Kabel VGA tersebut?
+                                </div>
+                                <div class="modal-footer">
+                                    <button type="button" class="btn btn-success" data-bs-dismiss="modal">Tutup</button>
+                                    <a href="formulir4.html"><button type="submit" class="btn btn-primary">Pinjam</button></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-md-4" style="margin-top: 25px" id="mouse">
+            <div class="card">
+                <img src="asset/img/mouse2-removebg-preview.png" class="card-img-top" alt="Mouse">
+                <div class="card-body">
+                    <h5 class="card-title text-white">Mouse</h5>
+                    <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modalMouse">
+                        Pinjam Barang
+                    </button>
+
+                    
+                    <div class="modal fade" id="modalMouse" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="modalMouseLabel" aria-hidden="true">
+                        <div class="modal-dialog">
+                            <div class="modal-content">
+                                <div class="modal-header">
+                                    <h5 class="modal-title" id="modalMouseLabel">Kesepakatan Peminjaman</h5>
+                                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                </div>
+                                <div class="modal-body">
+                                    Barang ini merupakan kepemilikan jurusan dan bisa digunakan untuk bersama. Maka jagalah barang tersebut agar bisa digunakan lebih lama.
+                                    <br> Apakah Anda akan meminjam Mouse tersebut?
+                                </div>
+                                <div class="modal-footer">
+                                    <button type="button" class="btn btn-success" data-bs-dismiss="modal">Tutup</button>
+                                    <a href="formulir4.html"><button type="submit" class="btn btn-primary">Pinjam</button></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-md-4" style="margin-top: 25px" id="speaker">
+            <div class="card">
+                <img src="asset/img/spekaer-removebg-preview.png" class="card-img-top" alt="Speaker">
+                <div class="card-body">
+                    <h5 class="card-title text-white">Speaker</h5>
+                    <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modalSpeaker">
+                        Pinjam Barang
+                    </button>
+
+                    
+                    <div class="modal fade" id="modalSpeaker" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="modalSpekaerLabel" aria-hidden="true">
+                        <div class="modal-dialog">
+                            <div class="modal-content">
+                                <div class="modal-header">
+                                    <h5 class="modal-title" id="modalSpeakerLabel">Kesepakatan Peminjaman</h5>
+                                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                </div>
+                                <div class="modal-body">
+                                    Barang ini merupakan kepemilikan jurusan dan bisa digunakan untuk bersama. Maka jagalah barang tersebut agar bisa digunakan lebih lama.
+                                    <br> Apakah Anda akan meminjam Speaker tersebut?
+                                </div>
+                                <div class="modal-footer">
+                                    <button type="button" class="btn btn-success" data-bs-dismiss="modal">Tutup</button>
+                                    <a href="formulir4.html"><button type="submit" class="btn btn-primary">Pinjam</button></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+         </div>  
+        </div>
+     </div>
+    </section>
+
+      
+      <footer class="bg-dark text-black text-center pb-3" >
+        <p class="text-white">&copy; 2024 Inventaris <i class="bi bi-box-seam"></i> Jurusan | by <a href="https://www.instagram.com/perpusmalang/?hl=id" class="text-white  fw-bold">Novel Nino</a></p>
+      </footer>
+      
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    
+</body>
+</html>

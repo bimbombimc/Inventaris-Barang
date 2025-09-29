@@ -1,0 +1,340 @@
+body {
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  margin: 0;
+  padding: 0;
+  background-color: #58c5c9;
+}
+
+header {
+  background-color: #007BFF;
+  color: white;
+  text-align: center;
+  padding: 1em 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.span1{
+  color: #007BFF;
+}
+
+.span{
+  color: #c07e1a;
+}
+
+.navbar-brand{
+  color: #007BFF;
+}
+
+.navbar-toggler {
+  border-color: rgb(82, 70, 70); 
+}
+
+.navbar-toggler-icon {
+  background-color: rgb(104, 83, 83); 
+}
+
+.container {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 50px;
+  padding: 0 15px;
+}
+
+.carousel-container {
+  flex: 1;
+  margin-right: 20px;
+  border-radius: 15px;
+  overflow: hidden;
+  background-color: #fff; 
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1); 
+}
+
+.info-container {
+  flex: 1;
+  background-color: #3887BE; 
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1); 
+}
+
+.carousel-item img {
+  border-radius: 10px;
+}
+
+.h2-carousel {
+  font-size: 2rem;
+  color: #ffffff;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.h4-carousel {
+  font-size: 1.5rem;
+  color: #ffffff;
+  margin-bottom: 15px;
+}
+
+.p-carousel{
+  color: #ffffff;
+}
+.ul-carousel {
+  list-style-type: disc;
+  margin-left: 20px;
+  color: #ffffff;
+}
+
+.ul li {
+  margin-bottom: 10px;
+  font-size: 1.1rem;
+}
+
+.btn-primary1 {
+  background: #38419D;
+  color: #ffffff;
+  padding: 10px 20px;
+  border-radius: 10px;
+  box-shadow: none;
+  border: none;
+  text-decoration: none;
+  align-items: center;
+}
+
+.btn-primary1:hover {
+  background: #555fc4;
+}
+
+.btn-primary1:active {
+  background: #3f468a;
+}
+
+.welcome-section {
+  height: 600px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url("asset/img/vecteezy_classroom-computers-view_11640356.jpg");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.welcome-section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.welcome-text {
+  position: relative;
+  color: rgb(255, 255, 255);
+  z-index: 1;
+  text-align: center;
+}
+
+.welcome-text p{
+    font-size: 20px;
+    color: #f4f4f4;
+    margin-bottom: 40px
+}
+
+.welcome-text h1 {
+  font-size: 2rem;
+  letter-spacing: 2px;
+}
+
+section {
+  padding-top: 20px;
+}
+
+.card{
+  background-color: #3887BE;
+}
+.card:hover{
+  background-color: #63afe6;
+}
+
+/* Style untuk Formulir */
+#form-peminjam {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #3887BE;
+  border: 3px solid #087bff;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+#form-peminjam h2 {
+  text-align: center;
+  font-family: 'Arial', sans-serif;
+  color: #ffffff;
+  margin-bottom: 20px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: bold;
+  color: #ffffff;
+  margin-bottom: 5px;
+}
+
+.form-group input[type="text"],
+.form-group input[type="number"],
+.form-group input[type="time"],
+.form-group select {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-sizing: border-box;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+.form-group input::placeholder {
+  color: #aaa;
+  font-style: italic;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(48, 50, 53, 0.5);
+}
+
+/* Tombol Kirim */
+.btn-primary2 {
+  display: inline-block;
+  text-align: center;
+  background-color: #38419D;
+  color: #fff;
+  padding: 10px 20px;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  width: 100%;
+  text-transform: uppercase;
+  margin-top: 10px;
+}
+
+.btn-primary2:hover {
+  background-color: #5e68ce;
+  transform: translateY(-2px);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  #form-peminjam {
+      padding: 15px;
+  }
+
+  .btn-primary {
+      font-size: 14px;
+      padding: 8px 15px;
+  }
+}
+        
+/* CSS untuk cetak  */
+        @media print {
+            body {
+                margin: 0;
+                padding: 0;
+                font-size: 12px;
+            }
+
+            table {
+                width: 100%;
+                border-collapse: collapse;
+            }
+
+            th, td {
+                border: 1px solid black;
+                padding: 8px;
+                text-align: left;
+            }
+
+            .table-bordered {
+                border: 1px solid black;
+            }
+
+            .btn {
+                display: none; 
+            }
+
+            footer, nav {
+                display: none; 
+            }
+        }
+                @media print {
+            table {
+                page-break-inside: avoid; 
+            }
+
+            tr {
+                page-break-inside: avoid;
+                page-break-after: auto;
+            }
+        }
+                @page {
+            size: auto; 
+            margin: 20mm; 
+        }
+
+.social-media {
+  text-align: center;
+  background: linear-gradient(
+    90deg,
+    #58c5c9 0%,
+    #58c5c9 100%
+  );
+}
+
+.social-media a {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+  width: 4rem;
+  height: 4rem;
+  background: transparent;
+  border: 0.2rem solid rgb(0, 0, 0);
+  border-radius: 50%;
+  font-size: 2rem;
+  color: rgb(0, 0, 0);
+  margin: 3rem 1.5rem 3rem 0;
+  transition: 0.5s ease;
+}
+.social-media a:hover {
+  background: white;
+  color: black;
+  box-shadow: 0 0 1rem black;
+}
+
+footer {
+  background-color: #f1f1f1;
+  text-align: center;
+  padding: 20px 0;
+}
+
+.footerdata {
+  background-color: #121415;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  position: relative;
+  bottom: 0;
+  width: 100%;
+}
